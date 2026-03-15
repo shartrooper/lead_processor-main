@@ -1,0 +1,18 @@
+# Binaries/builds
+lead_processor
+lead_processor.exe
+*.exe
+
+# CSV data files
+*.csv
+
+# Temporary bucket files and scratch
+bucket_*.tmp
+phone_buckets_*/
+*.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
